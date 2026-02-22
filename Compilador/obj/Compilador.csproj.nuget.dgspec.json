@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\CodeProjects\\Docente\\UES\\Compiladores\\CompiladorGUI\\Compilador\\Compilador.csproj": {}
+    "C:\\Users\\jaime\\source\\repos\\gitmartinanduaga\\CompiladorGUI\\Compilador\\Compilador.csproj": {}
   },
   "projects": {
-    "C:\\CodeProjects\\Docente\\UES\\Compiladores\\CompiladorGUI\\Compilador\\Compilador.csproj": {
+    "C:\\Users\\jaime\\source\\repos\\gitmartinanduaga\\CompiladorGUI\\Compilador\\Compilador.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\CodeProjects\\Docente\\UES\\Compiladores\\CompiladorGUI\\Compilador\\Compilador.csproj",
+        "projectUniqueName": "C:\\Users\\jaime\\source\\repos\\gitmartinanduaga\\CompiladorGUI\\Compilador\\Compilador.csproj",
         "projectName": "Compilador",
-        "projectPath": "C:\\CodeProjects\\Docente\\UES\\Compiladores\\CompiladorGUI\\Compilador\\Compilador.csproj",
-        "packagesPath": "C:\\Users\\marti\\.nuget\\packages\\",
-        "outputPath": "C:\\CodeProjects\\Docente\\UES\\Compiladores\\CompiladorGUI\\Compilador\\obj\\",
+        "projectPath": "C:\\Users\\jaime\\source\\repos\\gitmartinanduaga\\CompiladorGUI\\Compilador\\Compilador.csproj",
+        "packagesPath": "C:\\Users\\jaime\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\jaime\\source\\repos\\gitmartinanduaga\\CompiladorGUI\\Compilador\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\marti\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\jaime\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -22,7 +22,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -40,7 +39,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0-windows7.0": {
@@ -56,6 +56,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.24, 8.0.24]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.24, 8.0.24]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.24, 8.0.24]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.24, 8.0.24]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
@@ -64,7 +82,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

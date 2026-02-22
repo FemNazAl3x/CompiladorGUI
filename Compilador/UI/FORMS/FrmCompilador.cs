@@ -196,6 +196,34 @@ namespace Compilador.UI.Forms
             }
         }
 
-       
+        private void btnCompilar_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtEditor.Text))
+            {
+                MessageBox.Show("El editor está vacío.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            txtEstatus.AppendText("Analizador léxico iniciado." + Environment.NewLine);
+
+            txtTokens.Clear();
+
+            string[] lineas = txtEditor.Lines;
+
+            foreach (string linea in lineas)
+            {
+                string[] palabras = linea.Split(new char[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+
+                foreach (string palabra in palabras)
+                {
+                    txtTokens.AppendText("TOKEN -> " + palabra + Environment.NewLine);
+                }
+            }
+
+            txtEstatus.AppendText("Análisis finalizado." + Environment.NewLine);
+        }
+        
+
+        }
     }
-}
+
